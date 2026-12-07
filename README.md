@@ -1,33 +1,40 @@
-# Amdox AI-Powered Task Optimizer
 
-An AI-based employee productivity and wellness system that analyzes emotions and recommends suitable tasks based on mood and behavior patterns. The project combines machine learning, emotion analysis, and data visualization to create a smarter and healthier workplace environment.
+# 🚀 Amdox AI-Powered Task Optimizer
 
-## Features
+An AI-based employee productivity and wellness system that analyzes emotions and recommends suitable tasks based on mood and behavioral patterns. The project combines machine learning, emotion analysis, and interactive data visualization to create a smarter and healthier workplace environment.
 
-* Real-time emotion detection
-* Facial expression analysis
-* Text sentiment analysis
-* Task recommendation system
-* Stress and burnout alerts
-* Historical mood tracking
-* Team mood analytics dashboard
-* Secure data handling and privacy protection
-* Interactive UI with charts and analytics
+<p align="center">
+  <a href="https://ai-task-optimizer1.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Ayushh-sirswal/AI_Task_Optimizer">
+    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-## Technologies Used
+## ✨ Features
 
-* Python
-* Pandas
-* NumPy
-* Scikit-learn
-* OpenCV
-* DeepFace
-* TensorFlow
-* Streamlit
-* Matplotlib
-* Seaborn
+- Real-time emotion detection
+- Facial expression analysis
+- Text sentiment analysis
+- Intelligent task recommendation system
+- Stress and burnout alerts
+- Historical mood tracking
+- Team mood analytics dashboard
+- Secure data handling and privacy protection
+- Interactive dashboard with charts and analytics
 
-## Project Workflow
+## 🛠️ Technologies Used
+
+- **Programming:** Python
+- **Data Processing:** Pandas, NumPy
+- **Machine Learning:** Scikit-learn, TensorFlow
+- **Computer Vision:** OpenCV, DeepFace
+- **NLP:** TextBlob
+- **Visualization:** Matplotlib, Seaborn, Plotly
+- **Web Framework:** Streamlit
+
+## 🔄 Project Workflow
 
 1. Data Collection
 2. Data Preprocessing
@@ -37,32 +44,49 @@ An AI-based employee productivity and wellness system that analyzes emotions and
 6. Dashboard Visualization
 7. Alert Generation
 
-## Installation
+## ⚙️ Installation
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/Ayus-2/AI_Task_Optimizer.git
+git clone https://github.com/Ayushh-sirswal/AI_Task_Optimizer.git
 cd AI_Task_Optimizer
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
 streamlit run app.py
 ```
 
-## Project Objective
+## 🎯 Project Objective
 
-The main objective of this project is to improve employee productivity and mental well-being by using AI-driven emotion analysis and intelligent task allocation.
+The primary objective is to improve employee productivity and workplace well-being through AI-driven emotion analysis and intelligent task recommendations.
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
-* Voice emotion detection
-* Advanced AI recommendations
-* Mobile application support
-* Cloud deployment
-* Team collaboration analytics
+- Voice emotion detection
+- Advanced AI-powered recommendations
+- Mobile application support
+- Enhanced cloud deployment
+- Team collaboration analytics
 
-## Screenshots
+## 📸 Screenshots
 
-Add project screenshots here after completing the UI.
+Add application screenshots here to showcase the dashboard, emotion detection, and task recommendation features.
 
-## Author
+## 👨‍💻 Author
 
-Ayush Sirswal
-Data Analytics Intern
+**Ayush Sirswal**
+
+Data Analytics Intern | AI/ML Enthusiast
+
+- [LinkedIn](https://www.linkedin.com/in/ayush0302)
+- [GitHub](https://github.com/Ayushh-sirswal)
+- [Portfolio](https://ayushh-sirswal.github.io/Ayush_sirswal/)
